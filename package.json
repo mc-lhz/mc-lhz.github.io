@@ -12,5 +12,6 @@
   },
   "dependencies": {
     "astro": "^7.3.5"
-  }
+  },
+  "license": "LicenseRef-MITNC-1.0"
 }
